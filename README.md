@@ -291,7 +291,7 @@ La documentation API statique (Swagger UI + `openapi.json`) est hébergée sur G
 
 ## 👥 Équipe
 
-Ilhame El Mettichi · Soumya Laaouina · Ily
+Ilhame El Mettichi · Soumya Laaouina ·
 
 **Encadrant** : Pr. Mohamed EL Marouani, ENSA Al Hoceima
 
